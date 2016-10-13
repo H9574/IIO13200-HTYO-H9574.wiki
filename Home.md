@@ -8,3 +8,4 @@
 
 ##Sisältö:
 
+Käyttäjä voi kirjautua sisään kommentoidakseen ja laittaaksen itselleen muistiin pelejä.
