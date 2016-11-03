@@ -24,3 +24,4 @@
 |---|---|---|---|
 |13.10.|2h|Aiheen keksiminen ja speksi|Keksiä hyvä aihe|
 |27.10.|2h|Speksi ja palautus|pysyä aikataulussa|
+|2.11.|2h|mockup|fluidui.|
