@@ -16,7 +16,7 @@
 |pvm|tunnit|tehty|ongelmia|
 |---|---|---|---|
 |13.10.|3h|Repon luominen ja speksi|Saada repo toimimaan oikein ja näyttämään sivut|
-|27.10.|2h|Speksi ja palautus|pysyä aikataulussa|
+|27.10.|3h|Speksi ja palautus|pysyä aikataulussa|
 
 ## Valtterin aikataulut
 
