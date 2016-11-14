@@ -6,7 +6,8 @@ ei likes
 ### USER_GAME_COMMENT_TB
 likes lisätään
 
-### tietokannan luonti
+## tietokannan luonti
+### käyttäjä
 CREATE TABLE USER_TB(
 
 ID INT NOT NULL AUTO_INCREMENT,
@@ -18,7 +19,7 @@ password VARCHAR(45) NOT NULL,
 PRIMARY KEY ( ID ));
 
 
-
+### pelit
 CREATE TABLE GAME_TB(
 
 ID INT NOT NULL AUTO_INCREMENT,
@@ -30,7 +31,7 @@ likes int NULL,
 PRIMARY KEY ( ID ));
 
 
-
+### kommentit
 CREATE TABLE COMMENT_TB(
 
 ID INT NOT NULL AUTO_INCREMENT,
@@ -40,7 +41,7 @@ user_comment VARCHAR(450) NOT NULL,
 PRIMARY KEY ( ID ));
 
 
-
+### välitaulu
 CREATE TABLE USER_GAME_COMMENT_TB(
 
 ID INT NOT NULL AUTO_INCREMENT,
