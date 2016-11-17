@@ -1,13 +1,10 @@
 # MySQL
 ![MySQL tietokanta](https://github.com/H9574/IIO13200-HTYO-H9574/blob/master/ER-TABLE.png)
-### USER_TB
-ei likes
-
-### USER_GAME_COMMENT_TB
-likes lisätään
 
 ## tietokannan luonti
 ### käyttäjä
+CREATE TABLE PASS_TBL
+
 CREATE TABLE USER_TB(
 
 ID INT NOT NULL AUTO_INCREMENT,
