@@ -23,7 +23,7 @@ pass_fk int,
 
 PRIMARY KEY ( ID ),
 
-FOREIGN KEY ( pass_fk ) REFERENCES PASS_TBL( pass_fk )
+FOREIGN KEY ( pass_fk ) REFERENCES PASS_TBL( ID )
 
 );
 
@@ -35,7 +35,7 @@ ID INT NOT NULL AUTO_INCREMENT,
 
 game VARCHAR(45) NOT NULL,
 
-likes VARCHAR(4) NULL,
+likes_game VARCHAR(4) NULL,
 
 PRIMARY KEY ( ID )
 
@@ -51,14 +51,14 @@ user_fk INT,
 
 game_fk INT,
 
-likes VARCHAR(4) NULL,
+likes_comment VARCHAR(4) NULL,
 
 user_comment VARCHAR(450) NOT NULL,
 
 PRIMARY KEY ( ID ),
 
-FOREIGN KEY ( user_fk ) REFERENCES USER_TBL( user_fk ),
+FOREIGN KEY ( user_fk ) REFERENCES USER_TBL( ID ),
 
-FOREIGN KEY ( game_fk ) REFERENCES GAME_TBL( game_fk )
+FOREIGN KEY ( game_fk ) REFERENCES GAME_TBL( ID )
 
 );
