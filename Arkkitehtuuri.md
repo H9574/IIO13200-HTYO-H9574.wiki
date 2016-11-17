@@ -1,5 +1,5 @@
 # MySQL
-![MySQL tietokanta](https://github.com/H9574/IIO13200-HTYO-H9574/blob/master/ER-TABLE.png)
+![MySQL tietokanta](https://github.com/H9574/IIO13200-HTYO-H9574/blob/master/Images/DataSQL.png)
 
 ## tietokannan luonti
 ### käyttäjä
