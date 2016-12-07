@@ -21,7 +21,7 @@
 |4.11.|1,3h|css toimimaan ja rss sivu alkuun|css vähän pistää vastaan|
 |10.11.|3h|css ulkonäköä, xml tietokanta, alustava yhteys valmiiseen tietokantaan testaukseksi|xml tietokanta ei tule toimimaan|
 |12.11.|2h|MySQL tietokannan suunnittelua ja koodien tekemistä sille sekä piirtämistä|opettajan esimerkki ei ole järkevä, salasana tietokannassa?|
-|17.11.|3h|MySQL uusiksi ja pystyyn|kuinka yhdistellä tietoja tehokkaasti eri tauluista|
+|17.11.|3h|MySQL uusiksi ja pystyyn, tiedon tarkistus ennen tietokantaa|kuinka yhdistellä tietoja tehokkaasti eri tauluista|
 |24.11.|1,5h|masterin heittely kaikille sivuille|sisään ja uloskirjautumis napit aina näkyvissä|
 |25.11.|2h|yhteydenottoa tietokantaan, kommenttien haku|sql kyselyt ei toimi c# koodista|
 |26.11.|3h|Koodista yhteydenotot tietokantaan rekisteröimiseksi ja kirjautumiseksi|Koodin testausmahdollisuutta ei ole|
