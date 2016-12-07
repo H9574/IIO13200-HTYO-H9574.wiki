@@ -28,7 +28,7 @@
 |2.12.|5h|Sisään kirjautuminen korjattu|Kommentteja ei näy|
 |6.12.|4h|Kommentit näkyviin ja uusien kommenttien luominen|Mitään ei voinut testata koska kone|
 |7.12.|6h|Viime hetken korjausta|likes painikkeita ei ehditty tehdä|
-|yhteensä||||
+|yhteensä|37,8h|||
 
 ## Valtterin aikataulut
 
@@ -39,9 +39,10 @@
 |2.11.|2h|mockup|fluidui.|
 |3.11.|1h|Sivujen pohja ja css|css ei toimi|
 |4.11.|1,3h|css toimimaan ja rss sivu alkuun|css vähän pistää vastaan|
+|10.11.|3h|tietokannan miettimistä ja opettajan esimerkkien selaamista|xml tietokanta ei tule toimimaan|
 |17.11.|3h|master sivut pystyyn, alustava kuva nettisivuille||
 |24.11.|3h|vähän kaiken yleistä raapustelua||
 |25.11.|2h|rss-sivujen muotoilua|hankaluuksia tietokannasta haussa|
 |2.11.|4h|sivujen päähahmon tuunaus ja xml tekemistä|xml ei toimi aivan niin kuin pitäisi|
 |7.12.|6h|Viime hetken korjausta|likes painikkeita ei ehditty tehdä|
-|yhteensä||||
+|yhteensä|29,3h|||
