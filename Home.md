@@ -2,8 +2,8 @@
 
 |Henkilö|Työtehtävä|Vastuut|
 |:-:|:-:|:-:|
-|Sanna Räisänen|Manageri|ulkonäkö, tykkäys, SQL ja salausvastaava|
-|Valtteri Mäntylä-Blå|Ohjelmoija|ulkonäkö, tietokannat ja tiedon lähetys muilta sivuilta|
+|Sanna Räisänen|Manageri|suunnittelu, tietokannat ja salausvastaava|
+|Valtteri Mäntylä-Blå|Ohjelmoija|ulkonäkö ja tiedon lähetys muilta sivuilta|
 
 
 ##Sisältö:
