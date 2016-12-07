@@ -8,4 +8,4 @@
 
 ##Sisältö:
 
-Käyttäjä voi kirjautua sisään kommentoidakseen ja laittaaksen itselleen muistiin pelejä. Hän voi lukea muiden kommentteja sekä kirjoittaa että muokata omiaan. Hän voi tykätä kommenteista tai inhota niitä. Hän voi myös lukea muille sivuille kirjoitettuja kommentteja.
+Käyttäjä voi kirjautua sisään kommentoidakseen ja lukeakseen peleistä. Hän voi lukea muiden kommentteja sekä kirjoittaa että muokata omiaan. Hän voi tykätä kommenteista tai inhota niitä. Hän voi myös lukea muille sivuille kirjoitettuja kommentteja.
