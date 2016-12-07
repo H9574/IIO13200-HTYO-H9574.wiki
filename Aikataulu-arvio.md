@@ -20,6 +20,13 @@
 |3.11.|1h|Sivujen pohja ja css|css ei toimi|
 |4.11.|1,3h|css toimimaan ja rss sivu alkuun|css vähän pistää vastaan|
 
+|25.11.|2h|yhteydenottoa tietokantaan, kommenttien haku|sql kyselyt ei toimi c# koodista|
+|26.11.|3h|Koodista yhteydenotot tietokantaan rekisteröimiseksi ja kirjautumiseksi|Koodin testausmahdollisuutta ei ole|
+|2.12.|5h|Sisään kirjautuminen korjattu|Kommentteja ei näy|
+|6.12.|4h|Kommentit näkyviin ja uusien kommenttien luominen|Mitään ei voinut testata koska kone|
+|7.12.|6h|Viime hetken korjausta|likes painikkeita ei ehditty tehdä|
+|yhteensä||||
+
 ## Valtterin aikataulut
 
 |pvm|tunnit|tehty|ongelmia|
@@ -29,3 +36,6 @@
 |2.11.|2h|mockup|fluidui.|
 |3.11.|1h|Sivujen pohja ja css|css ei toimi|
 |4.11.|1,3h|css toimimaan ja rss sivu alkuun|css vähän pistää vastaan|
+|25.11.|2h|rss-sivujen muotoilua|hankaluuksia tietokannasta haussa|
+|2.11.|4h|sivujen päähahmon tuunaus ja xml tekemistä|xml ei toimi aivan niin kuin pitäisi|
+|7.12.|6h|Viime hetken korjausta|likes painikkeita ei ehditty tehdä|
