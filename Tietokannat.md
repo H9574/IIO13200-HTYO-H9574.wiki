@@ -10,4 +10,4 @@ xml
 
 MySQL tiedosto käyttäjätunnuksille sekä tunnusten salaus MD5
 
-[MySQL](https://github.com/H9574/IIO13200-HTYO-H9574/wiki/Arkkitehtuuri#mysql)
+[MySQL arkkitehtuuri kuva](https://github.com/H9574/IIO13200-HTYO-H9574/wiki/Arkkitehtuuri#mysql)
